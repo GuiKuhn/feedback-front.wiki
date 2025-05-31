@@ -1,24 +1,15 @@
-# Installation
+# Instalação
 
-Follow these steps to set up the project locally.
+Siga estes passos para configurar o projeto localmente.
 
-## Prerequisites
+## Pré-requisitos
 
-- [Node.js](https://nodejs.org/) (version 16+ recommended)
+- [Node.js](https://nodejs.org/) (recomendado versão 16 ou superior)
 - [npm](https://www.npmjs.com/)
 - [Git](https://git-scm.com/)
 
-## Clone the repository
+## Clone o repositório
 
 ```bash
 git clone https://github.com/GuiKuhn/feedback-front.git
 cd feedback-front
-```
-
-## Install dependencies
-
-```bash
-npm install
-```
-
-You’re now ready to run the project!
