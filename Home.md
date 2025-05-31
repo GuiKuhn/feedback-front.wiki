@@ -9,9 +9,6 @@ O Feedback Hero Front é um sistema frontend desenvolvido com React + TypeScript
 - [Vite](https://vitejs.dev/)
 - [Tailwind CSS](https://tailwindcss.com/)
 
-## 📦 Repositório
-- GitHub: [GuiKuhn/feedback-front](https://github.com/GuiKuhn/feedback-front)
-
 ---
 
 **Seções:**
@@ -19,3 +16,10 @@ O Feedback Hero Front é um sistema frontend desenvolvido com React + TypeScript
 - [Uso](./Usage)
 - [Desenvolvimento](./Development)
 - [Deploy](./Deployment)
+
+---
+
+## 📦 Repositório
+- GitHub: [GuiKuhn/feedback-front](https://github.com/GuiKuhn/feedback-front)
+
+
