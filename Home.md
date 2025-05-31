@@ -13,6 +13,3 @@ Este projeto é uma aplicação frontend baseada em React + TypeScript. Use este
 - [Uso](./Usage)
 - [Desenvolvimento](./Development)
 - [Deploy](./Deployment)
-- [Contribuindo](./Contributing)
-- [Perguntas Frequentes](./FAQ)
-- [Licença](./License)
