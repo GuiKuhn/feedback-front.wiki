@@ -1,6 +1,6 @@
-# Development
+# Desenvolvimento
 
-## Project Structure
+## Estrutura do Projeto
 
 ```txt
 src/
@@ -9,7 +9,7 @@ src/
   utils/
 ```
 
-- `src/`: Source code for the application
-- `components/`: Reusable UI components
-- `pages/`: Route-based pages (if using Next.js)
-- `assets/`: Used images
+- `src/`: Código-fonte da aplicação
+- `components/`: Páginas baseadas em rotas (caso esteja usando Next.js)
+- `pages/`: Páginas baseadas em rotas (caso esteja usando Next.js)
+- `assets/`: Imagens utilizadas
