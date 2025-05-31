@@ -19,10 +19,12 @@ cd feedback-front
 
 ```bash
 npm install
+```
 
 ## Iniciar projeto
 
 ```bash
-npm run
+npm run dev
+```
 
 
