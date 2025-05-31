@@ -14,6 +14,6 @@ npm run build
 
 # Executar em produção
 
-´´´bash
+```bash
 npm run start
 ```
