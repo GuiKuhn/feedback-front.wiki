@@ -1,18 +1,18 @@
 # Feedback Front
 
-Welcome to **Feedback Front**!  
-This project is a React+TypeScript-based frontend application. Use this wiki to find documentation on setup, usage, development, deployment (including Vercel), and more.
+Bem-vindo ao **Feedback Front**!  
+Este projeto é uma aplicação frontend baseada em React + TypeScript. Use este wiki para encontrar documentação sobre configuração, uso, desenvolvimento, deploy (incluindo Vercel) e mais.
 
-## 📦 Repository
+## 📦 Repositório
 - GitHub: [GuiKuhn/feedback-front](https://github.com/GuiKuhn/feedback-front)
 
 ---
 
-**Sections:**
-- [Installation](./Installation)
-- [Usage](./Usage)
-- [Development](./Development)
-- [Deployment](./Deployment)
-- [Contributing](./Contributing)
-- [FAQ](./FAQ)
-- [License](./License)
+**Seções:**
+- [Instalação](./Installation)
+- [Uso](./Usage)
+- [Desenvolvimento](./Development)
+- [Deploy](./Deployment)
+- [Contribuindo](./Contributing)
+- [Perguntas Frequentes](./FAQ)
+- [Licença](./License)
