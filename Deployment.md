@@ -1,10 +1,10 @@
-# Deployment
+# Deploy
 
-## Production Deployment
+## Deploy em Produção
 
-This project is deployed on [Vercel](https://vercel.com/), a platform for hosting modern frontend applications.
+Este projeto é implantado na [Vercel](https://vercel.com/), uma plataforma para hospedagem de aplicações frontend modernas.
 
-Every change pushed to the main branch is automatically deployed to our production environment on Vercel.  
-You can access the live application here: **https://feedback-frontv3.vercel.app/**
+Toda alteração enviada para a branch principal é automaticamente implantada no ambiente de produção na Vercel.  
+Você pode acessar a aplicação em funcionamento aqui: **https://feedback-frontv3.vercel.app/**
 
-No manual deployment steps are necessary for contributors—just push your changes to GitHub, and Vercel handles the rest!
+Nenhuma etapa manual de deploy é necessária para os colaboradores — basta enviar suas alterações para o GitHub e a Vercel cuida do resto!
