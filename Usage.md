@@ -1,23 +1,18 @@
-# Usage
+# Uso
 
-## Start the development server
+## Iniciar o servidor de desenvolvimento
 
 ```bash
 npm run dev
 ```
 
-The application will be accessible at [http://localhost:3000](http://localhost:3000) by default.
-
-## Building for Production
+# Gerar build para produção
 
 ```bash
 npm run build
 ```
 
-The build output will be in the `dist` or `.next` (if using Next.js) directory.
-
-## Running in Production
-
-```bash
+# Executar em produção
+´´´bash
 npm run start
 ```
