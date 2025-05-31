@@ -1,5 +1,3 @@
-# Uso
-
 ## Iniciar o servidor de desenvolvimento
 
 ```bash
