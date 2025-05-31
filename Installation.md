@@ -13,3 +13,15 @@ Siga estes passos para configurar o projeto localmente.
 ```bash
 git clone https://github.com/GuiKuhn/feedback-front.git
 cd feedback-front
+
+## Instale as dependências
+
+```bash
+npm install
+
+## Iniciar projeto
+
+```bash
+npm run
+
+
