@@ -1,4 +1,4 @@
-## Iniciar o servidor de desenvolvimento
+# Iniciar o servidor de desenvolvimento
 
 ```bash
 npm run dev
